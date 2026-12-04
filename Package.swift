@@ -11,8 +11,8 @@ import PackageDescription
 #if os(macOS)
 let coreTarget: Target = .binaryTarget(
     name: "ZaberMotionCore",
-    url: "https://software.zaber.com/downloads/ZML/Swift/10.3.1/ZaberMotionCore.xcframework.zip",
-        checksum: "e47545b642a2cc8d4048f6867c91b263a9d6c0bf4183bc85a01ac708c333fec8"
+    url: "https://software.zaber.com/downloads/ZML/Swift/10.3.2/ZaberMotionCore.xcframework.zip",
+        checksum: "3c92cee3cef6d0f9e1d5e03174285075022d09ec0b35d1a3b17e86dc6dc55fd8"
 )
 #else
 let coreTarget: Target = .systemLibrary(
